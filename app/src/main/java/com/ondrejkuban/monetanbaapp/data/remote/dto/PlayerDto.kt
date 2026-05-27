@@ -10,7 +10,7 @@ data class PlayerDto(
     val lastName: String?,
     val position: String?,
     @SerializedName("height")
-    val heightInInches: Int?,
+    val heightInInches: String?,
     @SerializedName("weight")
     val weightInPounds: Int?,
     @SerializedName("jersey_number")
