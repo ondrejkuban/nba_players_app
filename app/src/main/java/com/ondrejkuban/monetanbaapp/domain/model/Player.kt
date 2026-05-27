@@ -5,7 +5,7 @@ data class Player(
     val firstName : String,
     val lastName : String,
     val position : String?,
-    val heightInInches : Int?,
+    val heightInInches : String?,
     val weightInPounds : Int?,
     val jerseyNumber : Int?,
     val college : String?,
@@ -15,4 +15,5 @@ data class Player(
     val draftNumber : Int?,
     val team : Team?
 ){
+    fun getFullName() = "$firstName $lastName"
 }
