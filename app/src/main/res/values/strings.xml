@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">NBAapp</string>
+    <string name="unknown">Unknown</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="player_icon_content_description">Player icon</string>
+    <string name="action_close">Close</string>
+    <string name="detail_position">Position</string>
+    <string name="detail_team">Team</string>
+    <string name="detail_jersey">Jersey</string>
+    <string name="detail_height">Height</string>
+    <string name="detail_weight">Weight</string>
+    <string name="detail_college">College</string>
+    <string name="detail_country">Country</string>
+    <string name="detail_draft_year">Draft year</string>
+    <string name="detail_draft_round">Draft round</string>
+    <string name="detail_draft_number">Draft number</string>
+    <string name="detail_abbreviation">Abbreviation</string>
+    <string name="detail_city">City</string>
+    <string name="detail_name">Name</string>
+    <string name="detail_conference">Conference</string>
+    <string name="detail_division">Division</string>
 </resources>
